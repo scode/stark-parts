@@ -1,15 +1,15 @@
 # Temporary benchmark of the full Rust CI path. Cache keys isolate the cold run and its warm rerun.
-name: CI benchmark (ubuntu-latest)
+name: CI benchmark (ubuntu-24.04)
 on:
   push:
     branches:
-      - ci/boat-benchmark-20261211
+      - ci/github24-benchmark-20261211
 permissions:
   contents: read
   pull-requests: read
 jobs:
   changes:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     outputs:
       app: ${{ steps.filter.outputs.app }}
     steps:
@@ -45,7 +45,7 @@ jobs:
   fmt:
     needs: changes
     if: needs.changes.outputs.app == 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - name: Runner resources at start
@@ -59,7 +59,7 @@ jobs:
       - uses: actions-rust-lang/setup-rust-toolchain@v1
         with:
           components: rustfmt
-          cache-key: benchmark-20261211-ubuntu-latest
+          cache-key: benchmark-20261211-ubuntu-24.04
       - run: /usr/bin/time -f 'elapsed_seconds=%e max_process_rss_kb=%M' cargo fmt --all
           -- --check
         name: cargo fmt --all -- --check
@@ -76,7 +76,7 @@ jobs:
   clippy:
     needs: changes
     if: needs.changes.outputs.app == 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - name: Runner resources at start
@@ -93,12 +93,12 @@ jobs:
             ~/.cargo/registry
             ~/.cargo/git
             target
-          key: benchmark-20261211-ubuntu-latest-clippy-${{ runner.os }}-cargo-${{
+          key: benchmark-20261211-ubuntu-24.04-clippy-${{ runner.os }}-cargo-${{
             hashFiles('**/Cargo.lock') }}
       - uses: actions-rust-lang/setup-rust-toolchain@v1
         with:
           components: clippy
-          cache-key: benchmark-20261211-ubuntu-latest
+          cache-key: benchmark-20261211-ubuntu-24.04
       - run: /usr/bin/time -f 'elapsed_seconds=%e max_process_rss_kb=%M' cargo clippy
         name: cargo clippy
       - name: Runner resources at end
@@ -114,7 +114,7 @@ jobs:
   test:
     needs: changes
     if: needs.changes.outputs.app == 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - name: Runner resources at start
@@ -131,11 +131,11 @@ jobs:
             ~/.cargo/registry
             ~/.cargo/git
             target
-          key: benchmark-20261211-ubuntu-latest-test-${{ runner.os }}-cargo-${{
+          key: benchmark-20261211-ubuntu-24.04-test-${{ runner.os }}-cargo-${{
             hashFiles('**/Cargo.lock') }}
       - uses: actions-rust-lang/setup-rust-toolchain@v1
         with:
-          cache-key: benchmark-20261211-ubuntu-latest
+          cache-key: benchmark-20261211-ubuntu-24.04
       - run: /usr/bin/time -f 'elapsed_seconds=%e max_process_rss_kb=%M' cargo test
         name: cargo test
       - name: Runner resources at end
@@ -151,7 +151,7 @@ jobs:
   dprint:
     needs: changes
     if: needs.changes.outputs.app == 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - name: Runner resources at start
@@ -177,7 +177,7 @@ jobs:
   static-build:
     needs: changes
     if: needs.changes.outputs.app == 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - name: Runner resources at start
@@ -194,12 +194,12 @@ jobs:
             ~/.cargo/registry
             ~/.cargo/git
             target
-          key: benchmark-20261211-ubuntu-latest-static-build-${{ runner.os }}-cargo-${{
+          key: benchmark-20261211-ubuntu-24.04-static-build-${{ runner.os }}-cargo-${{
             hashFiles('**/Cargo.lock') }}
       - uses: actions-rust-lang/setup-rust-toolchain@v1
         with:
           target: wasm32-unknown-unknown
-          cache-key: benchmark-20261211-ubuntu-latest
+          cache-key: benchmark-20261211-ubuntu-24.04
       - uses: taiki-e/install-action@v2
         with:
           tool: trunk@0.22.0

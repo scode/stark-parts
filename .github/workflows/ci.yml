@@ -14,7 +14,7 @@ jobs:
   # This output deliberately asks whether anything outside the two generated catalog artifacts changed. `false`
   # therefore means the change is catalog-only and can take the lightweight validation path at the end of this file.
   changes:
-    runs-on: ubicloud
+    runs-on: boat-small
     outputs:
       app: ${{ steps.filter.outputs.app }}
     steps:
@@ -32,7 +32,7 @@ jobs:
   fmt:
     needs: changes
     if: needs.changes.outputs.app == 'true'
-    runs-on: ubicloud
+    runs-on: boat-small
     steps:
       - uses: actions/checkout@v4
       - uses: actions-rust-lang/setup-rust-toolchain@v1
@@ -43,7 +43,7 @@ jobs:
   clippy:
     needs: changes
     if: needs.changes.outputs.app == 'true'
-    runs-on: ubicloud
+    runs-on: boat-small
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
@@ -63,7 +63,7 @@ jobs:
   test:
     needs: changes
     if: needs.changes.outputs.app == 'true'
-    runs-on: ubicloud
+    runs-on: boat-small
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
@@ -81,7 +81,7 @@ jobs:
   dprint:
     needs: changes
     if: needs.changes.outputs.app == 'true'
-    runs-on: ubicloud
+    runs-on: boat-small
     steps:
       - uses: actions/checkout@v4
       - name: Check formatting with dprint
@@ -90,7 +90,7 @@ jobs:
   static-build:
     needs: changes
     if: needs.changes.outputs.app == 'true'
-    runs-on: ubicloud
+    runs-on: boat-small
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
@@ -117,7 +117,7 @@ jobs:
   catalog-check:
     needs: changes
     if: needs.changes.outputs.app != 'true'
-    runs-on: ubicloud
+    runs-on: boat-small
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4

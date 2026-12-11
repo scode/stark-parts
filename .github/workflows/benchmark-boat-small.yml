@@ -1,0 +1,228 @@
+# Temporary benchmark of the full Rust CI path. Cache keys isolate the cold run and its warm rerun.
+name: CI benchmark (boat-small)
+on:
+  push:
+    branches:
+      - ci/boat-benchmark-20261211
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  changes:
+    runs-on: boat-small
+    outputs:
+      app: ${{ steps.filter.outputs.app }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Runner resources at start
+        run: |-
+          ncpus=$(nproc)
+          printf 'Logical CPUs: %s\n' "$ncpus"
+          lscpu | sed -n '/Model name:/p'
+          free -m
+          df -h .
+          awk '/^pswp(in|out) /' /proc/vmstat
+      - uses: dorny/paths-filter@v3
+        id: filter
+        with:
+          predicate-quantifier: every
+          filters: |
+            app:
+              - "**"
+              - "!catalog/stark-parts.json5"
+              - "!catalog/BUILD_RECEIPT.md"
+          base: main
+      - name: Runner resources at end
+        if: always()
+        run: |-
+          ncpus=$(nproc)
+          printf 'Logical CPUs: %s\n' "$ncpus"
+          lscpu | sed -n '/Model name:/p'
+          free -m
+          df -h .
+          awk '/^pswp(in|out) /' /proc/vmstat
+    timeout-minutes: 12
+  fmt:
+    needs: changes
+    if: needs.changes.outputs.app == 'true'
+    runs-on: boat-small
+    steps:
+      - uses: actions/checkout@v4
+      - name: Runner resources at start
+        run: |-
+          ncpus=$(nproc)
+          printf 'Logical CPUs: %s\n' "$ncpus"
+          lscpu | sed -n '/Model name:/p'
+          free -m
+          df -h .
+          awk '/^pswp(in|out) /' /proc/vmstat
+      - uses: actions-rust-lang/setup-rust-toolchain@v1
+        with:
+          components: rustfmt
+          cache-key: benchmark-20261211-boat-small
+      - run: /usr/bin/time -f 'elapsed_seconds=%e max_process_rss_kb=%M' cargo fmt --all
+          -- --check
+        name: cargo fmt --all -- --check
+      - name: Runner resources at end
+        if: always()
+        run: |-
+          ncpus=$(nproc)
+          printf 'Logical CPUs: %s\n' "$ncpus"
+          lscpu | sed -n '/Model name:/p'
+          free -m
+          df -h .
+          awk '/^pswp(in|out) /' /proc/vmstat
+    timeout-minutes: 12
+  clippy:
+    needs: changes
+    if: needs.changes.outputs.app == 'true'
+    runs-on: boat-small
+    steps:
+      - uses: actions/checkout@v4
+      - name: Runner resources at start
+        run: |-
+          ncpus=$(nproc)
+          printf 'Logical CPUs: %s\n' "$ncpus"
+          lscpu | sed -n '/Model name:/p'
+          free -m
+          df -h .
+          awk '/^pswp(in|out) /' /proc/vmstat
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: benchmark-20261211-boat-small-clippy-${{ runner.os }}-cargo-${{
+            hashFiles('**/Cargo.lock') }}
+      - uses: actions-rust-lang/setup-rust-toolchain@v1
+        with:
+          components: clippy
+          cache-key: benchmark-20261211-boat-small
+      - run: /usr/bin/time -f 'elapsed_seconds=%e max_process_rss_kb=%M' cargo clippy
+        name: cargo clippy
+      - name: Runner resources at end
+        if: always()
+        run: |-
+          ncpus=$(nproc)
+          printf 'Logical CPUs: %s\n' "$ncpus"
+          lscpu | sed -n '/Model name:/p'
+          free -m
+          df -h .
+          awk '/^pswp(in|out) /' /proc/vmstat
+    timeout-minutes: 12
+  test:
+    needs: changes
+    if: needs.changes.outputs.app == 'true'
+    runs-on: boat-small
+    steps:
+      - uses: actions/checkout@v4
+      - name: Runner resources at start
+        run: |-
+          ncpus=$(nproc)
+          printf 'Logical CPUs: %s\n' "$ncpus"
+          lscpu | sed -n '/Model name:/p'
+          free -m
+          df -h .
+          awk '/^pswp(in|out) /' /proc/vmstat
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: benchmark-20261211-boat-small-test-${{ runner.os }}-cargo-${{
+            hashFiles('**/Cargo.lock') }}
+      - uses: actions-rust-lang/setup-rust-toolchain@v1
+        with:
+          cache-key: benchmark-20261211-boat-small
+      - run: /usr/bin/time -f 'elapsed_seconds=%e max_process_rss_kb=%M' cargo test
+        name: cargo test
+      - name: Runner resources at end
+        if: always()
+        run: |-
+          ncpus=$(nproc)
+          printf 'Logical CPUs: %s\n' "$ncpus"
+          lscpu | sed -n '/Model name:/p'
+          free -m
+          df -h .
+          awk '/^pswp(in|out) /' /proc/vmstat
+    timeout-minutes: 12
+  dprint:
+    needs: changes
+    if: needs.changes.outputs.app == 'true'
+    runs-on: boat-small
+    steps:
+      - uses: actions/checkout@v4
+      - name: Runner resources at start
+        run: |-
+          ncpus=$(nproc)
+          printf 'Logical CPUs: %s\n' "$ncpus"
+          lscpu | sed -n '/Model name:/p'
+          free -m
+          df -h .
+          awk '/^pswp(in|out) /' /proc/vmstat
+      - name: Check formatting with dprint
+        uses: dprint/check@v2.3
+      - name: Runner resources at end
+        if: always()
+        run: |-
+          ncpus=$(nproc)
+          printf 'Logical CPUs: %s\n' "$ncpus"
+          lscpu | sed -n '/Model name:/p'
+          free -m
+          df -h .
+          awk '/^pswp(in|out) /' /proc/vmstat
+    timeout-minutes: 12
+  static-build:
+    needs: changes
+    if: needs.changes.outputs.app == 'true'
+    runs-on: boat-small
+    steps:
+      - uses: actions/checkout@v4
+      - name: Runner resources at start
+        run: |-
+          ncpus=$(nproc)
+          printf 'Logical CPUs: %s\n' "$ncpus"
+          lscpu | sed -n '/Model name:/p'
+          free -m
+          df -h .
+          awk '/^pswp(in|out) /' /proc/vmstat
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: benchmark-20261211-boat-small-static-build-${{ runner.os }}-cargo-${{
+            hashFiles('**/Cargo.lock') }}
+      - uses: actions-rust-lang/setup-rust-toolchain@v1
+        with:
+          target: wasm32-unknown-unknown
+          cache-key: benchmark-20261211-boat-small
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: trunk@0.22.0
+      - run: /usr/bin/time -f 'elapsed_seconds=%e max_process_rss_kb=%M' npm ci
+        name: npm ci
+      - run: /usr/bin/time -f 'elapsed_seconds=%e max_process_rss_kb=%M' npm run build
+        name: npm run build
+      - run: /usr/bin/time -f 'elapsed_seconds=%e max_process_rss_kb=%M' npm run
+          test:build-scripts
+        name: npm run test:build-scripts
+      - run: /usr/bin/time -f 'elapsed_seconds=%e max_process_rss_kb=%M' npx playwright
+          install --with-deps chromium
+        name: npx playwright install --with-deps chromium
+      - run: /usr/bin/time -f 'elapsed_seconds=%e max_process_rss_kb=%M' npx playwright
+          test
+        name: npx playwright test
+      - name: Runner resources at end
+        if: always()
+        run: |-
+          ncpus=$(nproc)
+          printf 'Logical CPUs: %s\n' "$ncpus"
+          lscpu | sed -n '/Model name:/p'
+          free -m
+          df -h .
+          awk '/^pswp(in|out) /' /proc/vmstat
+    timeout-minutes: 12

@@ -91,7 +91,8 @@ page-view analytics should not add React, Next.js, or npm analytics package inte
 Continuous integration should classify changes before starting compilation. A change limited to the generated catalog
 and its build receipt validates the catalog crate and generated-file formatting without compiling or testing the web
 application. Any change outside those two generated files, including a change that also updates the catalog, runs the
-complete formatting, lint, test, static-build, and browser-test suite.
+complete formatting, lint, test, static-build, and browser-test suite. Both paths and the initial change classification
+run on Boat's `boat-small` GitHub Actions runners.
 
 The search index should be derived from the committed catalog state, not from a live Stark endpoint. The implementation
 may precompute normalized search text during the offline catalog update if that keeps browser code simpler and makes

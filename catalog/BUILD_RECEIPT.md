@@ -1,6 +1,6 @@
 # Stark Catalog Build Receipt
 
-This catalog was generated from Stark's current US Parts storefront on 2026-12-20 UTC, using its unauthenticated v3
+This catalog was generated from Stark's current US Parts storefront on 2026-12-26 UTC, using its unauthenticated v3
 catalog API, including mounting hardware.
 
 Build command:
@@ -24,5 +24,5 @@ sha256sum catalog/stark-parts.json5
 Relevant output:
 
 ```text
-4286e1a7c668315bc772202ef298ab5e43870ac54a07d8262f5171cb5ea67332  catalog/stark-parts.json5
+c91c65752466c3970e0ba3d42f017251fd7656c76007e638ef8a9384f89aac14  catalog/stark-parts.json5
 ```

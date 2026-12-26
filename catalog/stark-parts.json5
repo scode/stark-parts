@@ -1,7 +1,7 @@
 {
   metadata: {
     schema_version: 2,
-    generated_at: "2026-12-20T19:42:42.251047878Z",
+    generated_at: "2026-12-26T04:45:31.588867554Z",
     source: {
       api_base_url: "https://api.starkfuture.com/v3/product-catalog",
       country: "US",
@@ -908,7 +908,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 220
+                quantity: 209
               },
               description: "Give your Stark VARG SM a fresh, factory-finished look with the complete body kit in Snow White. Made from durable, impact-resistant polypropylene, the kit wraps the entire bike in a matched colour while providing the durability needed for everyday supermoto riding.\n\nThe single-unit design allows the complete bodywork to be removed together, rather than panel by panel. This makes cleaning, maintenance, and access to the bike quicker and more convenient.\n\nDesigned as a direct factory replacement for the Stark VARG SM.\n\nColour: Snow White.",
               description_localization_key: "spare_parts_product_body-kit-sm_variant_ssm1-p-kt-sw_description",
@@ -989,7 +989,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 344
+                quantity: 294
               },
               description: "Refresh the look and protection of your Stark VARG MX with the complete factory body kit in Forest Grey. Made from durable, impact-resistant polypropylene, the kit is designed to withstand the demands of motocross riding while keeping the bike looking clean and race-ready.\n\nIts single-unit design lets you remove the complete bodywork together, rather than taking off each panel individually. This makes routine cleaning, maintenance, and access to the bike much faster and more convenient.\n\nDesigned as a direct factory replacement for the Stark VARG MX, with all body panels matched in Forest Grey.",
               description_localization_key: "spare_parts_product_body-kit-mx_variant_smx1-p-kt-g_description",
@@ -1014,7 +1014,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 253
+                quantity: 226
               },
               description_localization_key: "spare_parts_product_body-kit-mx_variant_smx1-p-kt-sw_description",
               kit_contents: ["1 × Front fender MX/EX (Snow White)", "1 × Front left spoiler (Snow White)", "1 × Front right spoiler (Snow White)", "1 × Rear fender MX (Snow White)", "1 × Rear mud flap", "1 × Rear spoiler MX (Snow White)"]
@@ -1038,7 +1038,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 282
+                quantity: 249
               },
               description: "Refresh the look and protection of your Stark VARG MX with the complete factory body kit in Stark Red. Made from durable, impact-resistant polypropylene, the kit is designed to withstand the demands of motocross riding while keeping the bike looking clean and race-ready.\n\nIts single-unit design lets you remove the complete bodywork together, rather than taking off each panel individually. This makes routine cleaning, maintenance, and access to the bike much faster and more convenient.\n\nDesigned as a direct factory replacement for the Stark VARG MX, with all body panels matched in Stark Red.",
               description_localization_key: "spare_parts_product_body-kit-mx_variant_smx1-p-kt-r_description",
@@ -1098,7 +1098,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 30
+                quantity: 28
               },
               description: "Refresh the look and protection of your Stark VARG EX with the complete factory body kit in Forest Grey. Made from durable, impact-resistant polypropylene, the kit is designed to withstand the demands of enduro riding while keeping the bike looking clean and race-ready.\n\nIts single-unit design lets you remove the complete bodywork together, rather than taking off each panel individually. This makes routine cleaning, maintenance, and access to the bike much faster and more convenient.\n\nDesigned as a direct factory replacement for the Stark VARG EX , with all body panels matched in Forest Grey.",
               description_localization_key: "spare_parts_product_body-kit-ex_variant_sex1-p-kt-g_description",
@@ -1258,7 +1258,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 235
+                quantity: 132
               },
               description_localization_key: "spare_parts_product_fork-cover-set_variant_smx1-sf-fg_description"
             }
@@ -1563,7 +1563,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 26
+                quantity: 24
               },
               description: "KYB Hard rear shock, tuned by Technical Touch, with a spring of 50 N/mm. Recommended for riders weighing 90–110 kg (198–243 lbs).\nDelivers outstanding traction, comfort, and stability straight out of the box.\nThe 50 mm shock features a 16 mm NiCr-coated rod for low friction and durability, with triple adjustment for low-speed compression and rebound plus spring preload.\nIts optimized linkage progression delivers 303 mm of rear-wheel travel, balancing plush response over obstacles with controlled performance on bigger hits.\nFeaturing an internal setting optimized for enduro use, this shock is compatible with the VARG EX and VARG MX.\n\nFor faster riders, opt for one setting higher, while amateurs may prefer to go lower.",
               description_localization_key: "spare_parts_product_kyb-rear-shock-ex_variant_sex1-sr-sh-05_description"
@@ -1794,7 +1794,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 7
+                quantity: 4
               },
               description_localization_key: "spare_parts_product_carbon-fiber-subframe-with-gold-logo_variant_smx1-p-cf-01_description"
             }
@@ -1853,7 +1853,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 7
+                quantity: 6
               },
               description_localization_key: "spare_parts_product_left-carbon-fiber-spoiler_variant_smx1-p-cf-02_description"
             }
@@ -1912,7 +1912,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 82
+                quantity: 63
               },
               description_localization_key: "spare_parts_product_rear-aluminium-subframe_variant_smx1-f-rw_description"
             }
@@ -1971,7 +1971,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 49
+                quantity: 13
               },
               description_localization_key: "spare_parts_product_right-carbon-fiber-spoiler_variant_smx1-p-cf-03_description"
             }
@@ -2030,7 +2030,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 3
+                quantity: 5
               },
               description_localization_key: "spare_parts_product_swingarm_variant_smx1-sr-s-kt_description",
               kit_contents: ["4 × Cap rubber plug for motor case front hole and swingarm", "2 × Swingarm bearing bushing", "4 × Swingarm bushing cap", "2 × Swingarm friction washer", "4 × Swingarm radial shaft seal"]
@@ -2090,7 +2090,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 26
+                quantity: 17
               },
               description_localization_key: "spare_parts_product_side-stand-kit_variant_smx1-f-ss-kt_description",
               kit_contents: ["1 × M5x16 Top and bottom spring mount bolt", "1 × M8x20 bolt", "1 × M8x24 T45 Countersunk bolt", "1 × Side stand bolt o-ring", "1 × Side stand bracket", "1 × Side stand inner spring", "1 × Side stand leg", "1 × Side stand leg spring bracket", "1 × Side stand outer spring", "1 × Side stand pressed bushing", "1 × Side stand rubber strap", "1 × Side stand short bushing", "1 × Side stand spring plate bushing", "1 × Spring mount washer"]
@@ -2272,7 +2272,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 36
+                quantity: 35
               },
               description_localization_key: "spare_parts_product_aluminium-side-cap_variant_smx1-sr-s-03_description"
             }
@@ -2362,7 +2362,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 3
+                quantity: 4
               },
               description_localization_key: "spare_parts_product_front-plate-ex-sm_variant_sex1-p-np-01-vw_description"
             }
@@ -2420,7 +2420,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 39
+                quantity: 37
               },
               description_localization_key: "spare_parts_product_number-plate-mx_variant_smx1-p-np-01-sw_description"
             },
@@ -2443,7 +2443,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 49
+                quantity: 48
               },
               description_localization_key: "spare_parts_product_number-plate-mx_variant_smx1-p-np-01-vw_description"
             }
@@ -2525,7 +2525,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 14
+                quantity: 13
               },
               description_localization_key: "spare_parts_product_left-handguard_variant_sex1-hb-hg-02-sw_description"
             },
@@ -2548,7 +2548,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 11
+                quantity: 10
               },
               description: "Left handguard for Stark VARG — Varg White.\nDesigned to protects the rider's hands from branches, rocks, and roost while riding off-road.\nCompatible with Varg MX 1.2 and VARG EX.\nAlso compatible with VARG MX 1.0 equipped with either a rear foot brake or a rear hand brake with a Brembo master cylinder. Not compatible with the MX 1.0 equipped with a Formula rear master cylinder.\n\nAvailable in three colors:\n- Forest Grey: matches the Forest Grey body kit\n- Snow White: matches the Snow White Body kit\n- Varg White: matches the Stark Red body kit (same color as the front plate)",
               description_localization_key: "spare_parts_product_left-handguard_variant_sex1-hb-hg-02-vw_description"
@@ -2631,7 +2631,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 149
+                quantity: 122
               },
               description_localization_key: "spare_parts_product_right-handguard_variant_sex1-hb-hg-01-sw_description"
             },
@@ -2654,7 +2654,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 6
+                quantity: 5
               },
               description: "Right handguard for Stark VARG — Varg White.\nDesigned to protects the rider's hands from branches, rocks, and roost while riding off-road.\nCompatible with Varg MX 1.2 and VARG EX.\nAlso compatible with VARG MX 1.0 equipped with either a rear foot brake or a rear hand brake with a Brembo master cylinder. Not compatible with the MX 1.0 equipped with a Formula rear master cylinder.\n\nAvailable in three colors:\n- Forest Grey: matches the Forest Grey body kit\n- Snow White: matches the Snow White Body kit\n- Varg White: matches the Stark Red body kit (same color as the front plate)",
               description_localization_key: "spare_parts_product_right-handguard_variant_sex1-hb-hg-01-vw_description"
@@ -2706,7 +2706,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 47
+                quantity: 46
               },
               description_localization_key: "spare_parts_product_left-handguard-bracket-for-rear-foot-brake-setup_variant_sex1-hb-hg-03_description"
             }
@@ -2786,8 +2786,8 @@
                 currency: "USD"
               },
               availability: {
-                status: "AVAILABLE_HQ",
-                quantity: 76
+                status: "AVAILABLE",
+                quantity: 1
               },
               description_localization_key: "spare_parts_product_front-fender-mx-ex_variant_smx1-p-ff-01-sw_description"
             },
@@ -2810,7 +2810,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 9
+                quantity: 10
               },
               description_localization_key: "spare_parts_product_front-fender-mx-ex_variant_smx1-p-ff-01-r_description"
             }
@@ -2972,7 +2972,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 71
+                quantity: 55
               },
               description_localization_key: "spare_parts_product_front-left-spoiler_variant_smx1-p-fs-01-g_description"
             },
@@ -3018,7 +3018,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 58
+                quantity: 53
               },
               description_localization_key: "spare_parts_product_front-left-spoiler_variant_smx1-p-fs-01-r_description"
             }
@@ -3084,7 +3084,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 5
+                quantity: 3
               },
               description_localization_key: "spare_parts_product_front-right-spoiler_variant_smx1-p-fs-02-g_description"
             },
@@ -3130,7 +3130,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 12
+                quantity: 13
               },
               description_localization_key: "spare_parts_product_front-right-spoiler_variant_smx1-p-fs-02-r_description"
             }
@@ -3196,7 +3196,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 7
+                quantity: 5
               },
               description: "Replacement rear fender for Stark VARG EX and SM — Black.\nAvailable in 3 colors to match your body kit.\nThe black fender goes with the red body kit.\n\nThe M6 clip nuts are not included and can be taken from the original spoiler or purchased separately.\nThe central screw below the rear fender isn't included and is used to attach the seat to the subframe.",
               description_localization_key: "spare_parts_product_rear-fender-ex-sm_variant_sex1-p-rf-02-b_description"
@@ -3302,7 +3302,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 3
+                quantity: 2
               },
               description_localization_key: "spare_parts_product_rear-fender-mx_variant_smx1-p-rf-02-g_description"
             },
@@ -3324,8 +3324,8 @@
                 currency: "USD"
               },
               availability: {
-                status: "AVAILABLE_HQ",
-                quantity: 193
+                status: "AVAILABLE",
+                quantity: 1
               },
               description: "Replacement rear fender for Stark VARG MX — Snow White.\nAvailable in 3 colors to match your body kit.\n\nThe central screw below the rear fender isn't included and is used to attach the seat to the subframe.",
               description_localization_key: "spare_parts_product_rear-fender-mx_variant_smx1-p-rf-02-sw_description"
@@ -3349,7 +3349,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 3
+                quantity: 4
               },
               description: "Replacement rear fender for Stark VARG MX — Stark Red.\nAvailable in 3 colors to match your body kit.\n\nThe central screw below the rear fender isn't included and is used to attach the seat to the subframe.",
               description_localization_key: "spare_parts_product_rear-fender-mx_variant_smx1-p-rf-02-r_description"
@@ -3449,7 +3449,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 67
+                quantity: 53
               },
               description_localization_key: "spare_parts_product_homologation-license-plate-holder-ex_variant_sex1-p-rf-05_description"
             }
@@ -3601,7 +3601,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 4
+                quantity: 3
               },
               description_localization_key: "spare_parts_product_rear-mud-flap_variant_smx1-p-rf-03_description"
             }
@@ -3660,7 +3660,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 11
+                quantity: 10
               },
               description_localization_key: "spare_parts_product_swingarm-bearing-kit_variant_smx1-sr-rep-kt_description",
               kit_contents: ["2 × Swingarm bearing bushing", "4 × Swingarm bushing cap", "2 × Swingarm friction washer", "4 × Swingarm radial shaft seal"]
@@ -3721,7 +3721,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 241
+                quantity: 228
               },
               description_localization_key: "spare_parts_product_m6x12-5-t30-collar-bolt_variant_std-sc-0004_description"
             }
@@ -3794,7 +3794,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 22
+                quantity: 18
               },
               description_localization_key: "spare_parts_product_m8x30-bolt-2_variant_i14583-080030-10_description"
             }
@@ -3863,7 +3863,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 7
+                quantity: 6
               },
               description: "Rear spoiler for Stark VARG MX 1.0 and 1.2 — Forest Grey.\nDirect factory replacement in the original finish.\nAvailable in 3 colors to match your body kit.",
               description_localization_key: "spare_parts_product_rear-spoiler-mx_variant_smx1-p-rf-01-g_description"
@@ -3911,7 +3911,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 1
+                quantity: 2
               },
               description_localization_key: "spare_parts_product_rear-spoiler-mx_variant_smx1-p-rf-01-r_description"
             }
@@ -3969,7 +3969,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 4
+                quantity: 3
               },
               description: "Rear spoiler for Stark VARG EX and SM — Forest grey.\nDirect factory replacement in the original finish.\nAvailable in 3 colors to match your body kit.",
               description_localization_key: "spare_parts_product_rear-spoiler-ex-sm_variant_sex1-p-rf-01-g_description"
@@ -3993,7 +3993,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 5
+                quantity: 6
               },
               description_localization_key: "spare_parts_product_rear-spoiler-ex-sm_variant_sex1-p-rf-01-sw_description"
             },
@@ -4068,7 +4068,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 120
+                quantity: 82
               },
               description_localization_key: "spare_parts_product_skid-plate-foam_variant_smx1-f-sk-02_description"
             }
@@ -4135,7 +4135,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 42
+                quantity: 31
               },
               description_localization_key: "spare_parts_product_original-seat_variant_smx1-p-st-g_description"
             },
@@ -4158,7 +4158,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 34
+                quantity: 32
               },
               description_localization_key: "spare_parts_product_original-seat_variant_smx1-p-st-b_description"
             }
@@ -4750,8 +4750,8 @@
                 currency: "USD"
               },
               availability: {
-                status: "AVAILABLE_HQ",
-                quantity: 3
+                status: "NOT_AVAILABLE",
+                quantity: 0
               },
               description_localization_key: "spare_parts_product_grip-seat-jet-black_variant_smx1-p-st-b-rb_description"
             }
@@ -4810,7 +4810,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 4
+                quantity: 3
               },
               description_localization_key: "spare_parts_product_super-grip-seat-jet-black_variant_smx1-p-st-b-sg_description"
             }
@@ -4869,7 +4869,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 39
+                quantity: 37
               },
               description_localization_key: "spare_parts_product_rk-mxu-uw-ring-gold-520-chain-114t_variant_smx1-rw-t-01_description"
             }
@@ -4929,7 +4929,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 200
+                quantity: 150
               },
               description_localization_key: "spare_parts_product_nylon-skid-plate_variant_smx1-f-sk-01_description"
             }
@@ -5041,7 +5041,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 9
+                quantity: 8
               },
               description_localization_key: "spare_parts_product_license-plate-bracket-us_variant_sex1-p-rf-07_description"
             }
@@ -5374,7 +5374,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 43
+                quantity: 42
               },
               description_localization_key: "spare_parts_product_rear-chain-guide_variant_sex1-sr-s-09_description"
             }
@@ -5722,7 +5722,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 5
+                quantity: 4
               },
               description_localization_key: "spare_parts_product_rocker_arm_kit_variant_smx1-sr-ra-kt_description"
             }
@@ -5936,7 +5936,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 233
+                quantity: 224
               },
               description_localization_key: "spare_parts_product_footpegs-offroad-use-only_variant_smx1-f-fp-l_description"
             },
@@ -6186,7 +6186,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 9
+                quantity: 6
               },
               description_localization_key: "spare_parts_product_rear-disc-guard_variant_sex1-sr-dg-01_description"
             }
@@ -6406,7 +6406,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 53
+                quantity: 28
               },
               description_localization_key: "spare_parts_product_handlebar-bushing_variant_smx1-sf-tc-16_description"
             }
@@ -6571,7 +6571,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 13
+                quantity: 10
               },
               description_localization_key: "spare_parts_product_front-sprocket-washer_variant_smx1-pt-gb-10_description"
             }
@@ -6854,7 +6854,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 43
+                quantity: 41
               },
               description: "KYB Soft 50 mm rear shock spring for the Stark VARG MX, 54 N/mm. Recommended for riders weighing 55–75 kg (121–165 lbs).\n\nChoose the spring rate that matches your weight and riding style for ideal suspension balance.\nStiffer springs (higher N/mm) suit heavier riders or aggressive riding; softer springs improve small-bump compliance for lighter riders.\nGenuine OEM-spec spring, drop-in replacement on the KYB rear shock.\nNot compatible with the Factory Edition.\n\nOriginal spring settings:\n\nVARG EX Soft: 46 N/mm\nVARG EX Medium: 48 N/mm\nVARG EX Hard: 50 N/mm\nVARG MX Soft: 54 N/mm\nVARG MX Medium: 56 N/mm\nVARG MX Hard:  58 N/mm",
               description_localization_key: "spare_parts_product_shock-spring-50mm-36-n-mm_variant_120535000101_description"
@@ -6902,7 +6902,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 55
+                quantity: 53
               },
               description: "KYB Hard 50 mm rear shock spring for the Stark VARG MX, 58 N/mm. Recommended for riders weighing 90–110 kg (198–243 lbs).\n\nChoose the spring rate that matches your weight and riding style for ideal suspension balance.\nStiffer springs (higher N/mm) suit heavier riders or aggressive riding; softer springs improve small-bump compliance for lighter riders.\nGenuine OEM-spec spring, drop-in replacement on the KYB rear shock.\nNot compatible with the Factory Edition.\n\nOriginal spring settings:\n\nVARG EX Soft: 46 N/mm\nVARG EX Medium: 48 N/mm\nVARG EX Hard: 50 N/mm\nVARG MX Soft: 54 N/mm\nVARG MX Medium: 56 N/mm\nVARG MX Hard:  58 N/mm",
               description_localization_key: "spare_parts_product_shock-spring-50mm-36-n-mm_variant_120535000901_description"
@@ -6950,7 +6950,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 39
+                quantity: 38
               },
               description: "KYB rear shock spring for VARG MX and EX.\n62 N/mm\n\nChoose the spring rate that matches your weight and riding style for ideal suspension balance.\nStiffer springs (higher N/mm) suit heavier riders or aggressive riding; softer springs improve small-bump compliance for lighter riders.\nGenuine OEM-spec spring, drop-in replacement on the KYB rear shock.\nNot compatible with the Factory Edition.\n\nOriginal spring settings:\n\nVARG EX Soft: 46 N/mm\nVARG EX Medium: 48 N/mm\nVARG EX Hard: 50 N/mm\nVARG MX Soft: 54 N/mm\nVARG MX Medium: 56 N/mm\nVARG MX Hard:  58 N/mm",
               description_localization_key: "spare_parts_product_shock-spring-50mm-36-n-mm_variant_120535002501_description"
@@ -7013,7 +7013,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 97
+                quantity: 67
               },
               description_localization_key: "spare_parts_product_front-sprocket-ex-mx-sm_variant_smx1-pt-gb-12_description"
             },
@@ -7060,7 +7060,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 5
+                quantity: 2
               },
               description_localization_key: "spare_parts_product_front-sprocket-ex-mx-sm_variant_smx1-pt-gb-14_description"
             },
@@ -7299,6 +7299,10 @@
               conditions: {}
             },
             {
+              bike_variant_id: "varg-1.2",
+              conditions: {}
+            },
+            {
               bike_variant_id: "varg",
               conditions: {}
             }
@@ -7407,6 +7411,10 @@
               conditions: {}
             },
             {
+              bike_variant_id: "varg-1.2",
+              conditions: {}
+            },
+            {
               bike_variant_id: "varg",
               conditions: {}
             }
@@ -7455,7 +7463,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 4
+                quantity: 3
               },
               description_localization_key: "spare_parts_product_front-tire-pirelli-scorpion-mx32-mid-soft-80-100-21_variant_smx1-fw-t-21mx_description"
             }
@@ -7507,7 +7515,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 14
+                quantity: 13
               },
               description_localization_key: "spare_parts_product_rear-tire-pirelli-scorpion-mx32-mid-soft-110-90-19_variant_smx1-rw-t-19mx_description"
             }
@@ -7852,7 +7860,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 101
+                quantity: 98
               },
               description_localization_key: "spare_parts_product_17-sm-front-wheel_variant_ssm1-fw-17_description"
             }
@@ -8060,6 +8068,10 @@
           fitments: [
             {
               bike_variant_id: "varg-ex",
+              conditions: {}
+            },
+            {
+              bike_variant_id: "varg-1.2",
               conditions: {}
             },
             {
@@ -8450,7 +8462,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 6
+                quantity: 3
               },
               description_localization_key: "spare_parts_product_dunlop_rear_tire_sm_variant_ssm1-rw-t-17dn_description"
             }
@@ -8504,6 +8516,10 @@
             }
           ],
           fitments: [
+            {
+              bike_variant_id: "varg-ex",
+              conditions: {}
+            },
             {
               bike_variant_id: "varg-1.2",
               conditions: {}
@@ -8613,7 +8629,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 25
+                quantity: 22
               },
               description_localization_key: "spare_parts_product_rear-sprocket_variant_smx1-rw-t-47_description"
             },
@@ -9297,7 +9313,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 60
+                quantity: 56
               },
               description_localization_key: "spare_parts_product_wheel-shaft-lock-nut_variant_smx1-fw-s-03_description"
             }
@@ -9353,7 +9369,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 125
+                quantity: 117
               },
               description_localization_key: "spare_parts_product_handguard-top-mounting-bolt_variant_std-sc-0038_description"
             }
@@ -9459,7 +9475,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 180
+                quantity: 174
               },
               description_localization_key: "spare_parts_product_m6x16-bolt_variant_i14580-060016-08_description"
             }
@@ -9972,7 +9988,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 33
+                quantity: 38
               },
               description_localization_key: "spare_parts_product_body-kit-bolt-kit_variant_smx1-bolt-body-kt_description",
               kit_contents: ["11 × 6X12 T30 Delta screw", "4 × M6 Bushing", "2 × M6 clip nut for horn and rear spoiler", "11 × M6x12.5 T30 collar bolt", "4 × M6x16 bolt", "4 × M6x20 Homologation kit bolt", "1 × M6x32 T30 Collar bolt for seat base", "4 × M8 Plastic washer", "2 × M8x30 Bolt"]
@@ -10032,7 +10048,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 30
+                quantity: 13
               },
               description_localization_key: "spare_parts_product_body-kit-carbon-spoiler-bolt-kit_variant_smx1-bolt-carbon-kt_description",
               kit_contents: ["11 × 6X12 T30 Delta screw", "4 × M6 Bushing", "2 × M6 clip nut for horn and rear spoiler", "11 × M6x12.5 T30 collar bolt", "4 × M6x16 bolt", "4 × M6x20 Homologation kit bolt", "1 × M6x32 T30 Collar bolt for seat base", "3 × M6x6 T30 collar bolt", "4 × M8 Plastic washer", "2 × M8x30 Bolt", "8 × Rubber bumper"]
@@ -10093,7 +10109,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 252
+                quantity: 248
               },
               description_localization_key: "spare_parts_product_m6x6-t30-collar-bolt_variant_std-sc-0003_description"
             }
@@ -10274,7 +10290,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 93
+                quantity: 92
               },
               description_localization_key: "spare_parts_product_m8x24-t45-countersunk-bolt_variant_std-sc-0009_description"
             }
@@ -11178,7 +11194,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 48
+                quantity: 46
               },
               description_localization_key: "spare_parts_product_rocker-shock-bearing_variant_std-be-0005_description"
             }
@@ -11480,7 +11496,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 79
+                quantity: 68
               },
               description_localization_key: "spare_parts_product_footpeg-pin_variant_smx1-f-fp-03_description"
             }
@@ -11540,7 +11556,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 49
+                quantity: 48
               },
               description_localization_key: "spare_parts_product_rear-chain-guide-2_variant_smx1-sr-s-09_description"
             }
@@ -11592,7 +11608,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 27
+                quantity: 26
               },
               description_localization_key: "spare_parts_product_m6x32-t30-collar-bolt-for-seat-base_variant_std-sc-0007_description"
             }
@@ -11652,7 +11668,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 59
+                quantity: 58
               },
               description_localization_key: "spare_parts_product_rubber-strap_variant_std-rb-0007_description"
             }
@@ -12013,7 +12029,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 27
+                quantity: 25
               },
               description_localization_key: "spare_parts_product_m5x12-bolt_variant_i14580-050012-08_description"
             }
@@ -12185,7 +12201,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 24
+                quantity: 23
               },
               description_localization_key: "spare_parts_product_swingarm-front-chain-slider_variant_smx1-sr-s-08_description"
             }
@@ -12245,7 +12261,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 26
+                quantity: 22
               },
               description_localization_key: "spare_parts_product_right-side-plate_variant_smx1-f-a-02_description"
             }
@@ -12304,7 +12320,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 37
+                quantity: 31
               },
               description_localization_key: "spare_parts_product_left-side-plate_variant_smx1-f-a-01_description"
             }
@@ -12363,7 +12379,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 7
+                quantity: 6
               },
               description_localization_key: "spare_parts_product_frame-bottom-beam_variant_smx1-f-a-03_description"
             }
@@ -12542,7 +12558,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 170
+                quantity: 154
               },
               description_localization_key: "spare_parts_product_lower-front-chain-slider_variant_smx1-f-a-08_description"
             }
@@ -13029,7 +13045,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 7
+                quantity: 6
               },
               description_localization_key: "spare_parts_product_m6x20-homologation-kit-bolt_variant_i14580-060020-08_description"
             }
@@ -13081,7 +13097,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 66
+                quantity: 61
               },
               description_localization_key: "spare_parts_product_rubber-bumper_variant_std-rb-0005_description"
             }
@@ -13260,7 +13276,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 66
+                quantity: 65
               },
               description_localization_key: "spare_parts_product_license_plate_holder_bolt_variant_bn20146-060020-28_description"
             }
@@ -13432,7 +13448,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 69
+                quantity: 67
               },
               description_localization_key: "spare_parts_product_6x12-t30-delta-screw_variant_std-sc-0019_description"
             }
@@ -13552,7 +13568,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 123
+                quantity: 115
               },
               description_localization_key: "spare_parts_product_skid-plate-screw_variant_std-sc-0008_description"
             }
@@ -13611,7 +13627,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 91
+                quantity: 89
               },
               description_localization_key: "spare_parts_product_m8-plastic-washer_variant_i7092-080-pl_description"
             }
@@ -13671,7 +13687,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 8
+                quantity: 6
               },
               description_localization_key: "spare_parts_product_front-sprocket-bolt_variant_smx1-pt-gb-09_description"
             }
@@ -13792,7 +13808,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 21
+                quantity: 18
               },
               description_localization_key: "spare_parts_product_m6-rubber-rivet_variant_std-rb-0002_description"
             }
@@ -13973,7 +13989,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 24
+                quantity: 22
               },
               description_localization_key: "spare_parts_product_m10x56-bolt_variant_smx1-sr-ra-09_description"
             }
@@ -14095,7 +14111,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 30
+                quantity: 26
               },
               description_localization_key: "spare_parts_product_lower-handlebar-bracket_variant_smx1-sf-tc-12_description"
             }
@@ -14740,7 +14756,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 73
+                quantity: 71
               },
               description_localization_key: "spare_parts_product_m8x40-triple-clamp-bolt_variant_i14580-080040-08_description"
             }
@@ -14800,7 +14816,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 12
+                quantity: 10
               },
               description_localization_key: "spare_parts_product_handlebar-bracket-bushing_variant_smx1-sf-tc-14_description"
             }
@@ -15338,7 +15354,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 7
+                quantity: 5
               },
               description_localization_key: "spare_parts_product_rear-wheel-spacer_variant_smx1-rw-h-03_description"
             }
@@ -15397,7 +15413,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 11
+                quantity: 10
               },
               description_localization_key: "spare_parts_product_front-wheel-spacer-2_variant_smx1-fw-h-03_description"
             }
@@ -15625,7 +15641,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 5
+                quantity: 4
               },
               description_localization_key: "spare_parts_product_pull-rod-kit_variant_smx1-sr-pr-kt_description",
               kit_contents: ["2 × Pull rod bearing", "1 × Pull rod bearing bushing"]
@@ -16155,7 +16171,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 181
+                quantity: 178
               },
               description_localization_key: "spare_parts_product_kyb-02m-fork-oil-1l_variant_130070010101_description"
             }
@@ -16415,7 +16431,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 132
+                quantity: 122
               },
               description: "KYB 48 mm fork spring, 4.8 N/mm. Hard setting for the Stark VARG EX, recommended for riders weighing 90–110 kg (198–243 lbs). Also the Medium setting for the VARG MX (75–90 kg / 165–198 lbs).\nChoose the spring rate that matches your weight and riding style for ideal suspension balance.\nStiffer springs (higher N/mm) suit heavier riders or aggressive riding; softer springs improve small-bump compliance for lighter riders.\nHigh-tensile steel alloy holds up where the terrain gets rough, and an anti-corrosion finish keeps them intact through wet, muddy, punishing conditions.\nBuilt for serious off-road.\nNot compatible with the Factory Edition.\n\nOriginal spring settings:\n\nVARG EX Soft: 4.4 N/mm\nVARG EX Medium: 4.6 N/mm\nVARG EX Hard: 4.8 N/mm\nVARG MX Soft: 4.6 N/mm\nVARG MX Medium: 4.8 N/mm\nVARG MX Hard:  5 N/mm",
               description_localization_key: "spare_parts_product_fork-spring_variant_110054808601_description"
@@ -16439,7 +16455,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 50
+                quantity: 39
               },
               description: "KYB 48 mm fork spring for Stark VARG.\n5 N/mm — hard setting for the Stark VARG MX.\nChoose the spring rate that matches your weight and riding style for ideal suspension balance.\nStiffer springs (higher N/mm) suit heavier riders or aggressive riding; softer springs improve small-bump compliance for lighter riders.\nHigh-tensile steel alloy holds up where the terrain gets rough, and an anti-corrosion finish keeps them intact through wet, muddy, punishing conditions.\nBuilt for serious off-road.\nNot compatible with the Factory Edition.\n\nOriginal spring settings:\n\nVARG EX Soft: 4.4 N/mm\nVARG EX Medium: 4.6 N/mm\nVARG EX Hard: 4.8 N/mm\nVARG MX Soft: 4.6 N/mm\nVARG MX Medium: 4.8 N/mm\nVARG MX Hard:  5 N/mm",
               description_localization_key: "spare_parts_product_fork-spring_variant_110054808801_description"
@@ -17082,6 +17098,10 @@
               conditions: {}
             },
             {
+              bike_variant_id: "varg-1.2",
+              conditions: {}
+            },
+            {
               bike_variant_id: "varg",
               conditions: {}
             }
@@ -17288,7 +17308,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 12
+                quantity: 11
               },
               description_localization_key: "spare_parts_product_front-hub-inner-bushing_variant_smx1-fw-h-02_description"
             }
@@ -17911,7 +17931,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 15
+                quantity: 9
               },
               description_localization_key: "spare_parts_product_skf-front-and-rear-hub-bearing-seal-ring_variant_std-sr-0006_description"
             }
@@ -18212,7 +18232,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 30
+                quantity: 29
               },
               description_localization_key: "spare_parts_product_complete_rear_hand_brake_kit_ex_variant_sex1-br-rwhb-kt_description"
             }
@@ -18263,7 +18283,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 14
+                quantity: 12
               },
               description_localization_key: "spare_parts_product_rear-hand-brake-assembly_variant_sex1-br-rwh_description"
             }
@@ -18314,7 +18334,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 7
+                quantity: 12
               },
               description_localization_key: "spare_parts_product_rear-hand-brake-conversion-kit_variant_smx1-br-rwh2b-kt_description",
               kit_contents: ["1 × Banjo bolt for hand master cylinder and front caliper", "1 × Brembo rear hand brake hose", "1 × Rear hand brake master cylinder"]
@@ -18476,7 +18496,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 12
+                quantity: 10
               },
               description_localization_key: "spare_parts_product_brembo-rear-hand-brake-lever_variant_smx1-br-rwhb-08_description"
             }
@@ -18583,7 +18603,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 29
+                quantity: 22
               },
               description_localization_key: "spare_parts_product_35_front_brake_pads_variant_smx1-br-fw-04_description"
             }
@@ -18639,7 +18659,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 26
+                quantity: 22
               },
               description_localization_key: "spare_parts_product_front_brake_lever_sm_variant_ssm1-br-fw-07_description"
             }
@@ -18847,7 +18867,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 262
+                quantity: 246
               },
               description_localization_key: "spare_parts_product_brembo-front-brake-disc-260mm_variant_smx1-br-fw-260-x_description"
             }
@@ -18902,7 +18922,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 9
+                quantity: 8
               },
               description_localization_key: "spare_parts_product_brembo-rear-brake-disc-220mm_variant_smx1-br-rw-220-x_description"
             }
@@ -19016,7 +19036,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 199
+                quantity: 142
               },
               description_localization_key: "spare_parts_product_front-disc-guard_variant_sex1-sf-dg-01_description"
             }
@@ -19072,7 +19092,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 4
+                quantity: 2
               },
               description_localization_key: "spare_parts_product_front-disc-guard-holder_variant_sex1-sf-dg-81_description"
             }
@@ -19126,8 +19146,8 @@
                 currency: "USD"
               },
               availability: {
-                status: "AVAILABLE_HQ",
-                quantity: 42
+                status: "AVAILABLE",
+                quantity: 5
               },
               description_localization_key: "spare_parts_product_front-brake-caliper_variant_smx1-br-fw-01_description"
             }
@@ -19241,7 +19261,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 19
+                quantity: 18
               },
               description_localization_key: "spare_parts_product_banjo-bolt-for-hand-master-cylinder-and-front-caliper_variant_smx1-br-fw-06_description"
             }
@@ -19301,7 +19321,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 53
+                quantity: 45
               },
               description_localization_key: "spare_parts_product_front_brake_caliper_bolt_sm_variant_std-sc-0034_description"
             }
@@ -19456,7 +19476,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 18
+                quantity: 17
               },
               description_localization_key: "spare_parts_product_rear-hand-brake-master-cylinder_variant_smx1-br-rwhb-02_description"
             }
@@ -19506,8 +19526,8 @@
                 currency: "USD"
               },
               availability: {
-                status: "AVAILABLE",
-                quantity: 1
+                status: "AVAILABLE_HQ",
+                quantity: 33
               },
               description_localization_key: "spare_parts_product_front-brake-switch_variant_sex1-br-fw-80_description"
             }
@@ -19603,7 +19623,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 20
+                quantity: 19
               },
               description_localization_key: "spare_parts_product_rear-hand-brake-switch_variant_sex1-br-rwh-80_description"
             }
@@ -19996,7 +20016,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 49
+                quantity: 47
               },
               description_localization_key: "spare_parts_product_front-brake-lever_variant_smx1-br-fw-08_description"
             }
@@ -20420,7 +20440,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 76
+                quantity: 74
               },
               description_localization_key: "spare_parts_product_m6x16-master-cylinder-bolt_variant_std-sc-0016_description"
             }
@@ -20593,7 +20613,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 41
+                quantity: 40
               },
               description_localization_key: "spare_parts_product_brembo-rear-hand-brake-hose_variant_smx1-br-rwhb-03_description"
             }
@@ -20701,7 +20721,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 322
+                quantity: 278
               },
               description_localization_key: "spare_parts_product_banjo-bolt-and-brake-line-copper-washer_variant_smx1-br-fw-05_description"
             }
@@ -20998,7 +21018,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 20
+                quantity: 19
               },
               description_localization_key: "spare_parts_product_rear-brake-pedal-tip_variant_smx1-br-ls-03_description"
             }
@@ -21354,7 +21374,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 19
+                quantity: 17
               },
               description_localization_key: "spare_parts_product_gen-1-to-gen-2-powertrain-unit-conversion-kit_variant_smx1-pt-14z-g2-kt_description",
               kit_contents: ["1 × Gen 2 Powertrain unit", "1 × Gen 2 Top tube frame cable holder", "1 × Gen 2 Wiring harness"]
@@ -21404,7 +21424,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 111
+                quantity: 136
               },
               description_localization_key: "spare_parts_product_gen-2-powertrain-unit_variant_smx1-pt-14z-g2_description"
             }
@@ -21514,7 +21534,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 204
+                quantity: 199
               },
               description_localization_key: "spare_parts_product_gear-oil-drain-plug_variant_smx1-pt-cs-15_description"
             }
@@ -21573,7 +21593,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 271
+                quantity: 270
               },
               description_localization_key: "spare_parts_product_gear-oil-drain-plug-washer_variant_d7603a-10016015-cu_description"
             }
@@ -21632,7 +21652,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 37
+                quantity: 36
               },
               description_localization_key: "spare_parts_product_gear-oil-level-bolt-washer_variant_d7603a-05009010-cu_description"
             }
@@ -21691,7 +21711,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 168
+                quantity: 167
               },
               description_localization_key: "spare_parts_product_m5x8-gear-oil-level-bolt_variant_i14580-050008-08_description"
             }
@@ -21750,7 +21770,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 8
+                quantity: 7
               },
               description_localization_key: "spare_parts_product_right-motor-cover_variant_smx1-pt-cs-02_description"
             }
@@ -21809,7 +21829,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 15
+                quantity: 14
               },
               description_localization_key: "spare_parts_product_right-motor-cover-gasket_variant_smx1-pt-cs-06_description"
             }
@@ -22387,7 +22407,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 63
+                quantity: 60
               },
               description_localization_key: "spare_parts_product_battery_72_mx10_variant_smx1-b010-assy-kt_description"
             }
@@ -22434,7 +22454,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 66
+                quantity: 60
               },
               description_localization_key: "spare_parts_product_7-2-kwh-battery_variant_smx1-b06-assy-kt_description"
             }
@@ -22592,7 +22612,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 68
+                quantity: 62
               },
               description_localization_key: "spare_parts_product_charging-port-cap-gen-2_variant_smx1-pt-in-cap-op_description"
             }
@@ -22805,7 +22825,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 8
+                quantity: 7
               },
               description_localization_key: "spare_parts_product_wiring-harness_variant_sex1-wh-81_description"
             }
@@ -22958,7 +22978,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 46
+                quantity: 44
               },
               description_localization_key: "spare_parts_product_battery-can-bus-connector-cover_variant_std-pl-0001_description"
             }
@@ -23053,7 +23073,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 8
+                quantity: 6
               },
               description_localization_key: "spare_parts_product_battery-hv-connector-cover_variant_std-co-0083_description"
             }
@@ -23357,29 +23377,6 @@
           kit_contents: [],
           variants: [
             {
-              code: "1830e4ed-e78c-4f27-883d-750355a815a2",
-              sku: "SMX1-AC-SCH-80-RW",
-              stark_url: "https://starkfuture.com/parts-and-accessories/product/7-kw-fast-charger?variant=1830e4ed-e78c-4f27-883d-750355a815a2",
-              image_urls: ["https://assets.starkfuture.com/spare-parts-images/fast_charger.jpg"],
-              attributes: [
-                {
-                  code: "location_charger",
-                  option_code: "rest_of_world",
-                  option_display_name: "Rest of World",
-                  option_localization_key: "spare_parts_attribute_location_charger_option_rest_of_world_name"
-                }
-              ],
-              price: {
-                amount_minor: 99900,
-                currency: "USD"
-              },
-              availability: {
-                status: "AVAILABLE_HQ",
-                quantity: 66
-              },
-              description_localization_key: "spare_parts_product_7-kw-fast-charger_variant_smx1-ac-sch-80-rw_description"
-            },
-            {
               code: "f7681aa5-c5f0-4f89-8cbf-f88041974227",
               sku: "SMX1-AC-SCH-80-US",
               stark_url: "https://starkfuture.com/parts-and-accessories/product/7-kw-fast-charger?variant=f7681aa5-c5f0-4f89-8cbf-f88041974227",
@@ -23398,7 +23395,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 90
+                quantity: 75
               },
               description: "Fast 7 kW charger with 32 A plug, delivering rapid power to fully charge the VARG EX in just one hour. Note that the charger requires 32 A for full capacity.\n\nNorth America plug: use a standard socket compatible with the connector NEMA 14-50p to connect the power supply.\nEnsure that the plug connection is reliable and that the device is reliably grounded.\n\nNote: This is a single-phase charger (max. ~7.4 kW) despite using a 3-phase connector. Regulations may apply. Confirm compliance with your installer.",
               description_localization_key: "spare_parts_product_7-kw-fast-charger_variant_smx1-ac-sch-80-us_description"
@@ -23466,7 +23463,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 55
+                quantity: 44
               },
               description_localization_key: "spare_parts_product_portable-charger-3-3-kw_variant_std-ch-8000-us240_description"
             }
@@ -23947,7 +23944,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 91
+                quantity: 103
               },
               description: "Stand charger Europe.\nThe original charger is more than a simple power source. It doubles as a stable, purpose-built stand that allows you to securely position your bike while charging. Its robust design ensures maximum stability and safety during the charging process and also provides the perfect setup for performing mechanical adjustments or maintenance on your Stark VARG.\nDoesn't include the stand/support that must be purchased separately if needed.\nIncludes both the power cord and the cable between the charger and the bike.\n3.3 kW charger\nCharging time is 2h at 240 V",
               description_localization_key: "spare_parts_product_stand-charger_variant_smx1-ac-ch-81-eu_description",
@@ -23972,7 +23969,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 7
+                quantity: 6
               },
               description_localization_key: "spare_parts_product_stand-charger_variant_smx1-ac-ch-81-us240_description",
               kit_contents: ["1 × Stand charger power cord (US/CA 240V)", "1 × VARG charging cable"]
@@ -24248,7 +24245,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 403
+                quantity: 265
               },
               description_localization_key: "spare_parts_product_240v-120v-power-cord-adapter_variant_smx1-ac-ch-05-us001_description"
             }
@@ -24468,7 +24465,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 166
+                quantity: 159
               },
               description_localization_key: "spare_parts_product_stand-charger-power-cord-united-kingdom_variant_smx1-ac-ch-05-uk_description"
             }
@@ -24578,7 +24575,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 21
+                quantity: 20
               },
               description_localization_key: "spare_parts_product_varg-charging-cable_variant_smx1-ac-ch-02-wh_description"
             }
@@ -24798,7 +24795,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 13
+                quantity: 11
               },
               description_localization_key: "spare_parts_product_radiator-assembly_variant_smx1-cl-rd_description"
             }
@@ -24857,7 +24854,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 4
+                quantity: 3
               },
               description_localization_key: "spare_parts_product_gen-1-to-gen-2-cooling-system-conversion-kit_variant_smx1-cl-g2-kt_description"
             }
@@ -25250,7 +25247,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 16
+                quantity: 15
               },
               description_localization_key: "spare_parts_product_radiator-cooling-fan_variant_smx1-cl-fn-kt_description"
             }
@@ -25369,7 +25366,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 5
+                quantity: 4
               },
               description_localization_key: "spare_parts_product_motor-radiator-hose-outlet_variant_smx1-cl-hs-01_description"
             }
@@ -25428,7 +25425,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 10
+                quantity: 9
               },
               description_localization_key: "spare_parts_product_radiator-water-pump-hose-inlet_variant_smx1-cl-hs-03_description"
             }
@@ -25488,7 +25485,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 2
+                quantity: 1
               },
               description_localization_key: "spare_parts_product_water-pump-motor-hose-inlet_variant_smx1-cl-hs-02_description"
             }
@@ -25673,7 +25670,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 3
+                quantity: 1
               },
               description: "Stark VARG phone for VARG MX 1.0 — EU version.\nThe original companion display for first-generation VARG MX 1.0 bikes.\nNot compatible with VARG MX 1.2, EX, or SM.\nThe phone must be installed in the docking station with the charging port towards the right.",
               description_localization_key: "spare_parts_product_stark-phone_variant_smx1-phone-eu_description"
@@ -25697,7 +25694,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 53
+                quantity: 52
               },
               description_localization_key: "spare_parts_product_stark-phone_variant_smx1-phone-rw_description"
             }
@@ -25751,7 +25748,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 157
+                quantity: 151
               },
               description_localization_key: "spare_parts_product_arkenstone-phone_variant_smx1-phone-02-eu_description"
             },
@@ -25774,7 +25771,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 36
+                quantity: 34
               },
               description_localization_key: "spare_parts_product_arkenstone-phone_variant_smx1-phone-02-rw_description"
             }
@@ -25829,7 +25826,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 38
+                quantity: 33
               },
               description_localization_key: "spare_parts_product_arkenstone-screen-protector_variant_smx1-phone-02-sp_description"
             }
@@ -25884,7 +25881,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 117
+                quantity: 63
               },
               description_localization_key: "spare_parts_product_wireless-charging-module_variant_sex1-sf-d-ch-81_description"
             }
@@ -26233,7 +26230,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 28
+                quantity: 26
               },
               description_localization_key: "spare_parts_product_docking-station-small-foam_variant_smx1-sf-d-14_description"
             }
@@ -26382,7 +26379,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 41
+                quantity: 40
               },
               description_localization_key: "spare_parts_product_m8x25-handlebar-clamp-bolt_variant_i14580-080025-08_description"
             }
@@ -26441,7 +26438,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 10
+                quantity: 8
               },
               description_localization_key: "spare_parts_product_wh_connector_endcap_variant_smx1-sf-d-37_description"
             }
@@ -26500,7 +26497,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 101
+                quantity: 49
               },
               description_localization_key: "spare_parts_product_varg-ex-sm-control-switch_variant_sex1-hb-sw-80_description"
             }
@@ -26551,7 +26548,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 11
+                quantity: 8
               },
               description_localization_key: "spare_parts_product_varg-mx-1-2-control-switch_variant_smx1-hb-sw-80_description"
             }
@@ -26598,7 +26595,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 7
+                quantity: 6
               },
               description_localization_key: "spare_parts_product_varg-mx-1-0-control-switch_variant_smx1-hb-sw_description"
             }
@@ -26696,7 +26693,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 78
+                quantity: 73
               },
               description_localization_key: "spare_parts_product_varg-mx-1-2-ex-sm-throttle_variant_sex1-hb-05_description"
             }
@@ -26751,7 +26748,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 88
+                quantity: 86
               },
               description_localization_key: "spare_parts_product_varg-mx-1-0-throttle_variant_smx1-hb-05_description"
             }
@@ -26900,7 +26897,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 281
+                quantity: 258
               },
               description_localization_key: "spare_parts_product_handlebar-7075-t6-28-6mm-with-internal-routing_variant_sex1-sf-hb-01_description"
             }
@@ -26955,7 +26952,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 38
+                quantity: 37
               },
               description_localization_key: "spare_parts_product_varg-mx-1-0-handlebar-28-6mm_variant_smx1-sf-hb-01_description"
             }
@@ -27002,7 +26999,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 4
+                quantity: 3
               },
               description_localization_key: "spare_parts_product_handlebar-rubber-grommet-for-internal-routing_variant_smx1-wh-hb-09_description"
             }
@@ -27057,7 +27054,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 71
+                quantity: 66
               },
               description_localization_key: "spare_parts_product_grips-pair_variant_smx1-hb-gr-kt_description"
             }
@@ -27261,7 +27258,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 52
+                quantity: 37
               },
               description_localization_key: "spare_parts_product_north-star-headlight_variant_sex1-fr-l-85_description"
             }
@@ -27319,7 +27316,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 29
+                quantity: 21
               },
               description: "Silicone front left indicator, integrated directly into the front plate for a clean, streamlined look.\nCompatible with VARG EX and SM.\n\nNote that these indicators are not street legal in every country.\nWhen the homologation indicators supplied with the bike are installed and connected, the integrated indicators are automatically disabled.\n\nSold individually.",
               description_localization_key: "spare_parts_product_integrated-front-indicator_variant_sex1-fr-l-81_description"
@@ -27343,7 +27340,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 42
+                quantity: 33
               },
               description_localization_key: "spare_parts_product_integrated-front-indicator_variant_sex1-fr-l-82_description"
             }
@@ -27393,7 +27390,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 9
+                quantity: 8
               },
               description_localization_key: "spare_parts_product_front_eu_indicator_set_ex_variant_sex1-fr-l-84_description"
             }
@@ -27662,7 +27659,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 27
+                quantity: 23
               },
               description_localization_key: "spare_parts_product_6x14-t30-front-and-rear-lights-bolt_variant_std-sc-0041_description"
             }
@@ -27714,7 +27711,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 9
+                quantity: 8
               },
               description_localization_key: "spare_parts_product_tail-light_variant_sex1-re-l-80_description"
             }
@@ -27843,7 +27840,7 @@
               },
               availability: {
                 status: "AVAILABLE",
-                quantity: 12
+                quantity: 10
               },
               description_localization_key: "spare_parts_product_rear-indicator-set-eu_variant_sex1-re-l-87_description"
             }
@@ -28095,7 +28092,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 14
+                quantity: 12
               },
               description_localization_key: "spare_parts_product_top-triple-clamp-v2_variant_sex1-sf-tc-03_description"
             }
@@ -28146,8 +28143,8 @@
                 currency: "USD"
               },
               availability: {
-                status: "AVAILABLE_HQ",
-                quantity: 192
+                status: "NOT_AVAILABLE",
+                quantity: 0
               },
               description_localization_key: "spare_parts_product_body-kit-sm-skoll-black-us_variant_ssm1-p-kt-b_description",
               kit_contents: ["1 × Front fender SM (Stark Red)", "1 × Front left spoiler (Stark Red)", "1 × Front right spoiler (Stark Red)", "1 × Rear fender EX/SM (Black)", "1 × Rear mud flap", "1 × Rear spoiler EX/SM (Stark Red)"]
@@ -28194,8 +28191,8 @@
                 currency: "USD"
               },
               availability: {
-                status: "AVAILABLE_HQ",
-                quantity: 15
+                status: "NOT_AVAILABLE",
+                quantity: 0
               },
               description_localization_key: "spare_parts_product_body-kit-ex-skoll-black-us_variant_sex1-p-kt-b_description",
               kit_contents: []
@@ -28242,8 +28239,8 @@
                 currency: "USD"
               },
               availability: {
-                status: "AVAILABLE_HQ",
-                quantity: 125
+                status: "NOT_AVAILABLE",
+                quantity: 0
               },
               description_localization_key: "spare_parts_product_body-kit-mx-skoll-black-us_variant_smx1-p-kt-b_description",
               kit_contents: []
@@ -28295,7 +28292,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 112
+                quantity: 104
               },
               description_localization_key: "spare_parts_product_original-seat-skoll_variant_ssm1-p-st-b_description"
             }
@@ -28486,7 +28483,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 127
+                quantity: 117
               },
               description_localization_key: "spare_parts_product_front_brake_pads_galfer_variant_smx1-br-fw-10_description"
             }
@@ -28886,7 +28883,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 2
+                quantity: 1
               },
               description_localization_key: "spare_parts_product_battery-65-refurbished_variant_smx1-b-100s4p-rfb_description"
             }
@@ -28933,7 +28930,7 @@
               },
               availability: {
                 status: "AVAILABLE_HQ",
-                quantity: 2
+                quantity: 1
               },
               description_localization_key: "spare_parts_product_battery-72-refurbished_variant_smx1-b06-assy-rfb_description"
             }
@@ -28956,6 +28953,54 @@
       ],
       category_paths: [
         ["powertrain", "battery"]
+      ]
+    },
+    {
+      code: "m3x16-docking-station-side-bolt",
+      display_name: "M3x16 Docking station side bolt",
+      localization_key: "spare_parts_product_m3x16-docking-station-side-bolt_name",
+      stark_url: "https://starkfuture.com/parts-and-accessories/product/m3x16-docking-station-side-bolt",
+      image_urls: ["https://assets.starkfuture.com/spare-parts-images/admin/699cc670-4562-4d3f-a9f3-8f6ac7e032ad.webp"],
+      articles: [
+        {
+          code: "m3x16-docking-station-side-bolt",
+          display_name: "M3x16 Docking station side bolt",
+          description: "Side bolt for the docking station.\n1 required\nTorque: 3 Nm",
+          localization_key: "spare_parts_product_m3x16-docking-station-side-bolt_name",
+          description_localization_key: "spare_parts_product_m3x16-docking-station-side-bolt_description",
+          stark_url: "https://starkfuture.com/parts-and-accessories/product/m3x16-docking-station-side-bolt",
+          image_urls: ["https://assets.starkfuture.com/spare-parts-images/admin/699cc670-4562-4d3f-a9f3-8f6ac7e032ad.webp"],
+          kit_memberships: [],
+          kit_contents: [],
+          variants: [
+            {
+              code: "9f972038-6551-4b8b-919e-442b2cd7b0ec",
+              sku: "I14580-030016-27",
+              stark_url: "https://starkfuture.com/parts-and-accessories/product/m3x16-docking-station-side-bolt?variant=9f972038-6551-4b8b-919e-442b2cd7b0ec",
+              image_urls: ["https://assets.starkfuture.com/spare-parts-images/admin/699cc670-4562-4d3f-a9f3-8f6ac7e032ad.webp"],
+              attributes: [],
+              price: {
+                amount_minor: 349,
+                currency: "USD"
+              },
+              availability: {
+                status: "AVAILABLE_HQ",
+                quantity: 96
+              },
+              description_localization_key: "spare_parts_product_m3x16-docking-station-side-bolt_variant_i14580-030016-27_description"
+            }
+          ],
+          fitments: [
+            {
+              bike_variant_id: "varg-sm",
+              conditions: {}
+            }
+          ]
+        }
+      ],
+      category_paths: [
+        ["lighting", "front-lighting"],
+        ["lighting", "rear-lighting"]
       ]
     }
   ]
